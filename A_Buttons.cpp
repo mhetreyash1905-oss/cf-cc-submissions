@@ -1,38 +1,37 @@
-#include<bits/stdc++.h>
+#include <bits/stdc++.h>
+#define ll long long
 using namespace std;
 
-int main()
-{
+int main() {
+
     int t;
     cin >> t;
 
-    while(t--)
-    {
-        long long a, b, c;
+    while (t--) {
+        
+        ll a, b, c;
         cin >> a >> b >> c;
 
-        if (c % 2 == 0)
-        {
-            if (a > b)
-            {
-                cout<<"First"<<endl;
+        if(c%2 == 0){
+            if(a>b){
+                cout << "First" << endl;
             }
-            else
-            {
+            else {
                 cout << "Second" << endl;
             }
+        
         }
-        else
-        {
-            if (b > a)
-            {
+        else{
+            if(b>a){
                 cout << "Second" << endl;
             }
-            else
-            {
+            else{
                 cout << "First" << endl;
             }
         }
+
+
+
     }
 
     return 0;
